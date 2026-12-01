@@ -5,6 +5,7 @@ Windows and various apps.
 ## List of mods
 
 ### Mods available on the Windhawk mods catalog
+* [Always Show/Hide USB Tray Icon](#always-showhide-usb-tray-icon)
 * [Confirm Closing Multiple Tabs in File Explorer](#confirm-closing-multiple-tabs-in-file-explorer)
 * [CrystalDiskInfo Smart Auto-Refresh](#crystaldiskinfo-smart-auto-refresh)
 * [Ctrl+Backspace Fix for Win32 Text Boxes](#ctrlbackspace-fix-for-win32-text-boxes)
@@ -28,6 +29,30 @@ Windows and various apps.
 
 <br>
 <h2 align="center">List of mods available on the Windhawk mods catalog</h2>
+
+## Always Show/Hide USB Tray Icon
+[Install this mod from the Windhawk mods catalog](https://windhawk.net/mods/usb-tray-icon-visibility-override)
+| [C++ source code](/mods/usb-tray-icon-visibility-override.wh.cpp)
+
+By default, the "Safely Remove Hardware and Eject Media" icon in the system tray
+is shown when any removable devices are plugged into the PC, and completely
+hidden when none are plugged in.
+
+This mod allows you to override the default visibility of this tray icon: always
+show it to keep the "Open Devices and Printers" menu item accessible, or always
+hide it completely to declutter the system tray.
+
+![](/screenshots/usb-tray-icon-visibility-override.png) \
+*USB tray icon always shown even when no removable devices are plugged in*
+
+Looking to declutter the system tray even further? Check out these mods:
+
+| Mod | Author | Description |
+| :-- | :----- | :---------- |
+| [Taskbar tray system icon tweaks](https://windhawk.net/mods/taskbar-tray-system-icon-tweaks) | m417z | Hides system icons: volume, network, battery, etc. (Windows 11 only) |
+| [Disable Tray Icons](https://windhawk.net/mods/disable-tray-icons) | aubymori | Disables all tray icons for specific apps |
+
+---
 
 ## Confirm Closing Multiple Tabs in File Explorer
 [Install this mod from the Windhawk mods catalog](https://windhawk.net/mods/confirm-closing-multiple-explorer-tabs)
@@ -142,6 +167,7 @@ both menu heights to any custom value.
 
 ### Recommended mods
 Enhance the overall context menu experience with these complementary mods:
+
 | Mod | Author | Note |
 | :-- | :----- | :--- |
 | [Classic context menu on Windows 11](https://windhawk.net/mods/explorer-context-menu-classic) | m417z | Requires Windows 11 or later |

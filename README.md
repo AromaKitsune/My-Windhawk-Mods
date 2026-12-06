@@ -18,7 +18,6 @@ Windows and various apps.
 * [Better file sizes in Explorer details](#better-file-sizes-in-explorer-details) (forked mod)
 * [Fix Darkmode ListViews](#fix-darkmode-listviews) (forked mod)
 * [Notepad++ Tweaks](#notepad-tweaks)
-* [Transparent Idle Desktop Icons](#transparent-idle-desktop-icons)
 * [VMware Workstation Library TreeView Tweaks](#vmware-workstation-library-treeview-tweaks)
 
 ### Archived mods
@@ -414,26 +413,6 @@ movement. Curiously, this issue also affects several items below it (e.g., items
 system-wide bug that affects `SysListView32` controls (not just in Notepad++)
 and does not occur in Windows 10 or earlier. Removing the InfoTip solves this
 obstruction.
-
----
-
-## Transparent Idle Desktop Icons
-[C++ source code](/mods/transparent-idle-desktop-icons.wh.cpp)
-
-Makes desktop icons semi-transparent when they are not actively being interacted
-with. When the mouse hovers over the desktop area, the icons will instantly
-restore to full opacity. After the cursor leaves the desktop or remains idle
-for the configured duration, the icons fade back to the custom opacity level.
-
-![](/screenshots/transparent-idle-desktop-icons.png)
-
-### ⚠️ Important note ⚠️
-This mod has a known incompatibility with the
-"[Desktop Live Overlay](https://windhawk.net/mods/desktop-live-overlay)" mod.
-Running both mods simultaneously will cause the wallpaper to turn completely
-black when interacting with the desktop, or artificially darken when idle. For
-the best experience, it is highly recommended to use only one of these mods at a
-time.
 
 ---
 

@@ -4,7 +4,7 @@ Windows and various apps.
 
 ## List of mods
 
-### Mods available in the Windhawk mods catalog
+### Mods available on the Windhawk mods catalog
 * [Always Show/Hide USB Tray Icon](#always-showhide-usb-tray-icon)
 * [Confirm Closing Multiple Tabs in File Explorer](#confirm-closing-multiple-tabs-in-file-explorer)
 * [CrystalDiskInfo Smart Auto-Refresh](#crystaldiskinfo-smart-auto-refresh)
@@ -14,7 +14,7 @@ Windows and various apps.
 * [Never Auto-Expand Explorer Tree Items](#never-auto-expand-explorer-tree-items)
 * [Restore AutoRun Icon in Drive Properties](#restore-autorun-icon-in-drive-properties)
 
-### Mods available only in this GitHub repo
+### Mods available on this GitHub repo
 * [Better file sizes in Explorer details](#better-file-sizes-in-explorer-details) (forked mod)
 * [Fix Darkmode ListViews](#fix-darkmode-listviews) (forked mod)
 * [Notepad++ Tweaks](#notepad-tweaks)
@@ -31,7 +31,7 @@ Non-catalog mods that are no longer maintained. These mods have been moved to a
 ---
 
 <br>
-<h2 align="center">List of mods available in the Windhawk mods catalog</h2>
+<h2 align="center">List of mods available on the Windhawk mods catalog</h2>
 
 ## Always Show/Hide USB Tray Icon
 [Install this mod from the Windhawk mods catalog](https://windhawk.net/mods/usb-tray-icon-visibility-override)
@@ -281,7 +281,7 @@ icon restoration code integrated, so you don't need to use both mods together.
 ---
 
 <br>
-<h2 align="center">List of Mods available only in this GitHub repo</h2>
+<h2 align="center">List of mods available on this GitHub repo</h2>
 
 ## Better file sizes in Explorer details
 [C++ source code](/mods/explorer-details-better-file-sizes.wh.cpp)
@@ -451,15 +451,15 @@ First, install [Windhawk](https://windhawk.net/) and pick one method below to
 install mods:
 
 ### From the Windhawk mods catalog
-Recommended if those mods are available in the Windhawk mods catalog.
+Recommended if those mods are available on the Windhawk mods catalog.
 1. Launch Windhawk.
 2. Click the "Explore" button.
-3. Search one of my mods by typing a mod name shown in this GitHub repo.
+3. Search one of my mods by typing a mod name shown on this GitHub repo.
 4. Click "Details".
 5. Click "Install", and the mod is installed.
 
 ### Manual installation
-Install mods locally only if those mods are not in the Windhawk mods catalog.
+Install mods locally only if those mods are not on the Windhawk mods catalog.
 1. Launch Windhawk.
    * If you're installing a forked mod, turn off the original mod  to avoid
    conflicts.

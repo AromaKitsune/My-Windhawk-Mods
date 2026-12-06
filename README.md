@@ -22,7 +22,7 @@ Windows and various apps.
 * [VMware Workstation Library TreeView Tweaks](#vmware-workstation-library-treeview-tweaks)
 
 ### Archived mods
-Mods that are no longer maintained. Moved to a
+Non-catalog mods that are no longer maintained. These mods have been moved to a
 [separate list](/misc/archived-mods/README.md).
 
 ## Info

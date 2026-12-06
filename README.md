@@ -210,7 +210,7 @@ with a usage bar.
   decimal place (e.g., `64.1%`).
 * **Hide storage management button:** Hides the "Details" or "Disk Clean-up"
   button.
-  * This button is labeled as "Details" on Windows 11 and later, and as
+  * This button is labelled as "Details" on Windows 11 and later, and as
     "Disk Clean-up" on Windows 10 and earlier.
   * It is recommended to hide this button for localised systems to prevent a UI
     collision with a long "Space used" string for the disk usage percentage
@@ -451,17 +451,16 @@ First, install [Windhawk](https://windhawk.net/) and pick one method below to
 install mods:
 
 ### From the Windhawk mods catalog
-Recommended if those mods are available in the Windhawk mods catalog.
+Recommended, if available in the Windhawk mods catalog.
 1. Launch Windhawk.
 2. Click the "Explore" button.
-3. Search one of my mods by typing a mod name shown in this GitHub repo.
+3. Search for one of my mods by typing a mod name shown in this GitHub repo.
 4. Click "Details".
 5. Click "Install", and the mod is installed.
 
-### Manual installation
-Install mods locally only if those mods are not in the Windhawk mods catalog.
+### Manual installation (from this GitHub repo)
 1. Launch Windhawk.
-   * If you're installing a forked mod, turn off the original mod  to avoid
+   * If you're installing a forked mod, turn off the original mod to avoid
    conflicts.
 2. Click "Create a new mod" and clear everything in the text editor.
 3. Copy the C++ code from this GitHub repo.

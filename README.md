@@ -21,6 +21,10 @@ Windows and various apps.
 * [Transparent Idle Desktop Icons](#transparent-idle-desktop-icons)
 * [VMware Workstation Library TreeView Tweaks](#vmware-workstation-library-treeview-tweaks)
 
+### Archived mods
+Mods that are no longer maintained. Moved to a
+[separate list](/misc/archived-mods/README.md).
+
 ## Info
 * [How to install mods](#how-to-install-mods)
 * [License](#license)

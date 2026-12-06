@@ -21,7 +21,7 @@ Windows and various apps.
 * [VMware Workstation Library TreeView Tweaks](#vmware-workstation-library-treeview-tweaks)
 
 ### Archived mods
-Mods that are no longer maintained. Moved to a
+Non-catalog mods that are no longer maintained. These mods have been moved to a
 [separate list](/misc/archived-mods/README.md).
 
 ## Info
@@ -451,7 +451,7 @@ First, install [Windhawk](https://windhawk.net/) and pick one method below to
 install mods:
 
 ### From the Windhawk mods catalog
-Recommended, if available in the Windhawk mods catalog.
+Recommended for mods available in the Windhawk mods catalog.
 1. Launch Windhawk.
 2. Click the "Explore" button.
 3. Search for one of my mods by typing a mod name shown in this GitHub repo.
@@ -459,6 +459,8 @@ Recommended, if available in the Windhawk mods catalog.
 5. Click "Install", and the mod is installed.
 
 ### Manual installation (from this GitHub repo)
+Install mods locally only if they are not available in the Windhawk mods
+catalog.
 1. Launch Windhawk.
    * If you're installing a forked mod, turn off the original mod to avoid
    conflicts.

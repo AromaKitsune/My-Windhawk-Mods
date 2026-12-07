@@ -13,6 +13,7 @@ Windows and various apps.
 * [Disk Usage Bar in Drive Properties](#disk-usage-bar-in-drive-properties)
 * [Never Auto-Expand Explorer Tree Items](#never-auto-expand-explorer-tree-items)
 * [Restore AutoRun Icon in Drive Properties](#restore-autorun-icon-in-drive-properties)
+* [Save BitLocker Recovery Key Anywhere](#save-bitlocker-recovery-key-anywhere)
 
 ### Mods available only in this GitHub repo
 * [Better file sizes in Explorer details](#better-file-sizes-in-explorer-details) (forked mod)
@@ -277,6 +278,33 @@ prevent it from functioning.
 
 **Note:** The "Disk Usage Bar in Drive Properties" mod already has the AutoRun
 icon restoration code integrated, so you don't need to use both mods together.
+
+---
+
+## Save BitLocker Recovery Key Anywhere
+[Install this mod from the Windhawk mods catalog](https://windhawk.net/mods/save-bitlocker-recovery-key-anywhere)
+| [C++ source code](/mods/save-bitlocker-recovery-key-anywhere.wh.cpp)
+
+By default, the BitLocker Drive Encryption wizard prevents saving a recovery key
+as a `.TXT` file to an encrypted drive, including cloud-synced folders located
+on that drive.
+
+This mod lifts that restriction, allowing you to save the recovery key file to
+any location.
+
+![](/screenshots/save-bitlocker-recovery-key-anywhere.png)
+
+### ⚠️ Warning: Risk of data loss
+Do not keep the only copy of the recovery key on the drive it protects. If
+BitLocker prompts for the recovery key (e.g., after a firmware update or TPM
+change), you will not be able to access the file.
+
+If you save a recovery key to a BitLocker-encrypted USB drive, the pre-boot
+recovery screen cannot read it. You will need to unlock that USB drive on
+another PC first.
+
+To avoid losing access to your data, save the key to a cloud-synced folder and
+make sure it finishes syncing, or keep another backup elsewhere.
 
 ---
 
